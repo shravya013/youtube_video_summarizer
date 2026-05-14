@@ -1,0 +1,6 @@
+yt-dlp
+faster-whisper
+gradio
+rich
+pydantic
+python-dotenv
